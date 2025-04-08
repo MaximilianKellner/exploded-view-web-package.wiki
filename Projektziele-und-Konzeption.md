@@ -1,3 +1,6 @@
+## Concept map
+![Concept map](https://github.com/user-attachments/assets/29a3c158-db0e-4254-860f-96297ae0a76c)
+[Quelle (Figma Board)](https://www.figma.com/board/RcSMqqvDBrkwL3dCG0Wz6w/Praxisprojekt?node-id=0-1&t=nVdJ3M5cc5YzZ4li-1)
 
 ## 1. Exploded View Technik und Vorgehen
 - 2D vs. 3D Visualisierungen (svg vs volles 3d)
