@@ -8,6 +8,8 @@
 
 <img src="https://github.com/user-attachments/assets/842497f1-c113-487b-9477-c97c5f3cb85a" alt="grafik" width="400"/>
 
+***
 
 [Exploded view](https://www.vectary.com/examples/power-bank-configurator/)
+
 <img src="https://github.com/user-attachments/assets/262f83b5-924a-4c10-a1e1-8def3fd7f15c" alt="grafik" width="400"/>
