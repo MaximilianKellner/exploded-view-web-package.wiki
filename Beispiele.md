@@ -1,0 +1,13 @@
+[Handy Kamera](https://www.oneplus.com/at/7pro#/)
+
+<img src="https://github.com/user-attachments/assets/4af8e37d-89b7-4bfb-8113-0a47e810375e" alt="grafik" width="400"/>
+
+***
+
+[Flags](https://www.dji.com/de/mavic-3-pro?site=brandsite&from=landing_page)
+
+<img src="https://github.com/user-attachments/assets/842497f1-c113-487b-9477-c97c5f3cb85a" alt="grafik" width="400"/>
+
+
+[Exploded view](https://www.vectary.com/examples/power-bank-configurator/)
+<img src="https://github.com/user-attachments/assets/262f83b5-924a-4c10-a1e1-8def3fd7f15c" alt="grafik" width="400"/>
