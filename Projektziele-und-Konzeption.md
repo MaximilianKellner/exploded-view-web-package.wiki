@@ -1,5 +1,6 @@
 ## Concept map
-![Concept map](https://github.com/user-attachments/assets/29a3c158-db0e-4254-860f-96297ae0a76c)
+<img width="2340" alt="Praxisprojekt" src="https://github.com/user-attachments/assets/8e0445fb-4fd8-4a01-aa31-e21dadc319cd" />
+
 [Quelle (Figma Board)](https://www.figma.com/board/RcSMqqvDBrkwL3dCG0Wz6w/Praxisprojekt?node-id=0-1&t=nVdJ3M5cc5YzZ4li-1)
 
 ## 1. Exploded View Technik und Vorgehen
