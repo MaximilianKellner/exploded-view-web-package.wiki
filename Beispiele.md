@@ -4,17 +4,17 @@
 
 ***
 
-[Flags](https://www.dji.com/de/mavic-3-pro?site=brandsite&from=landing_page)
-
-<img src="https://github.com/user-attachments/assets/842497f1-c113-487b-9477-c97c5f3cb85a" alt="grafik" width="400"/>
-
-***
-
 [Exploded view](https://www.vectary.com/examples/power-bank-configurator/)
 
 <img src="https://github.com/user-attachments/assets/262f83b5-924a-4c10-a1e1-8def3fd7f15c" alt="grafik" width="400"/>
 
 ***
 [statische Exploded view Keychron](https://keychron.de/de/collections/all-products/products/keychron-q5-pro-qmk-via-wireless-custom-mechanical-keyboard-iso-layout-collection)
+
 <img src="https://github.com/user-attachments/assets/e718fdec-542d-4b20-bff8-0b2438244630" alt="grafik" width="400"/>
+
 ***
+
+[Flags](https://www.dji.com/de/mavic-3-pro?site=brandsite&from=landing_page)
+
+<img src="https://github.com/user-attachments/assets/842497f1-c113-487b-9477-c97c5f3cb85a" alt="grafik" width="400"/>
