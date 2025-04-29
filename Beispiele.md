@@ -1,6 +1,7 @@
 [Handy Kamera](https://www.oneplus.com/at/7pro#/)
 
 <img src="https://github.com/user-attachments/assets/4af8e37d-89b7-4bfb-8113-0a47e810375e" alt="grafik" width="400"/>
+
 Umsetzung mit mehreren Bildern. 
 Main Body + Kameraelement frame für frame als Animation.
 ***
