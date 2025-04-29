@@ -10,6 +10,8 @@ Main Body + Kameraelement frame für frame als Animation.
 
 <img src="https://github.com/user-attachments/assets/262f83b5-924a-4c10-a1e1-8def3fd7f15c" alt="grafik" width="400"/>
 
+3d Modell
+
 ***
 [statische Exploded view Keychron](https://keychron.de/de/collections/all-products/products/keychron-q5-pro-qmk-via-wireless-custom-mechanical-keyboard-iso-layout-collection)
 
