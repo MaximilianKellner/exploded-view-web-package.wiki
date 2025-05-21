@@ -19,6 +19,7 @@
 * Doku
    * Exposé
    * Beispiele
+   * Readme
 
 ## KW16
 * Doku
@@ -34,7 +35,6 @@
 ## KW10 2025
 * Doku
    * Recherche -> Themenfindung
-   * 
 
 
 **...**
