@@ -1,4 +1,4 @@
-# Namenskonvention für explodierbare Objekte
+## Namenskonvention für explodierbare Objekte
 
 Objekte müssen benannt werden, um ihre Explosionsebene und optional ihre Richtung zu definieren.
 
