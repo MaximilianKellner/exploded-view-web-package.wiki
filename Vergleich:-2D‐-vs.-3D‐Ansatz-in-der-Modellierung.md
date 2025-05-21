@@ -6,12 +6,13 @@ Die Wahl zwischen einem **2D-Ansatz** und einem **3D-Ansatz** ist eine grundlege
 
 ### Vorteile:
 
-* **Schlagwort:** Text
+* **Automatisierte Animation:** Der User kann sein 3D Modell erstellen und benennen und Die Animation wird automatisch generiert.
 
 ### Nachteile:
 
-* **Achsen:** Die Programme benutzen andere Achsbezeichnug, was bei der Erstellung und Benennungn der Komponenten verwirren kann
-* **Beleuchtung :** Die Beleuchtung wird anders gehandhabt, sodass eine schöne blender szene in TREE.js als überbelichtet erscheinen kann.
+* **Achsen:** Die Programme benutzen andere Achsbezeichnug, was bei der Erstellung und Benennungn der Komponenten verwirren kann.
+* **Beleuchtung :** Die Beleuchtung wird anders gehandhabt, sodass eine Blenderszene in TREE.js als überbelichtet erscheinen kann.
+* **Eingeschränkte Kreativität:** Die animationen verlaufen sehr Linear und begrenzen den kreativen handlungsspielraum des Nutzers im Vergleich zu einer eigens erstellten Animation in Blender.
 ---
 
 ## 2D-Ansatz
