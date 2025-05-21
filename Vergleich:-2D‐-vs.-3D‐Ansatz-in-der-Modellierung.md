@@ -1,6 +1,3 @@
-# Vergleich: 2D- vs. 3D-Ansatz in der Modellierung
-
-
 Die Wahl zwischen einem **2D-Ansatz** und einem **3D-Ansatz** ist eine grundlegende Entscheidung, welche den Aufbau des Projektes stark beinflusst. Im folgenden ist eine Übersicht von Vor- und Nachteilen der Ansätze, welche aus den POCs erarbeitet wurden.
 
 ---
