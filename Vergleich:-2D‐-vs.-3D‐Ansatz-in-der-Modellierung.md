@@ -10,7 +10,7 @@ Die Wahl zwischen einem **2D-Ansatz** und einem **3D-Ansatz** ist eine grundlege
 
 ### Nachteile:
 
-* **Achsen:** Die Programme benutzen andere Achsbezeichnug, was bei der Erstellung und Benennungn der Komponenten verwirren kann.
+* **Achsen:**  Einige Programme nutzen unterschiedliche Achsbezeichnugen (y/z oben), was bei der Erstellung und Benennungn der Komponenten verwirren kann.
 * **Beleuchtung :** Die Beleuchtung wird anders gehandhabt, sodass eine Blenderszene in TREE.js als überbelichtet erscheinen kann.
 * **Eingeschränkte Kreativität:** Die animationen verlaufen sehr Linear und begrenzen den kreativen handlungsspielraum des Nutzers im Vergleich zu einer eigens erstellten Animation in Blender.
 ---
