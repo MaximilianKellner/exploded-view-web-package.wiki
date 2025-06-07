@@ -1,3 +1,6 @@
+## KW23
+* Neue Titel und Froschungsfragen
+
 ## KW21
 * POC [3D-Modell im Browser mit Three.js anzeigen](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/blob/main/POC/render-3d-file/poc-render-3d-file-browser.md) Konzeption & Implementation
 * POC [Animation nach Namenskonvention](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/blob/main/POC/layer-naming-test/poc-layer-naming-test.md) Konzeption & Implementation
