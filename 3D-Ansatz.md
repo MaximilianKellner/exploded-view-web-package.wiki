@@ -22,3 +22,5 @@ Objekte müssen benannt werden, um ihre Explosionsebene und optional ihre Richtu
 **Wichtig:**
 -   Ohne `exp-` oder gültiges `L<Nummer>` wird das Objekt nicht verarbeitet.
 -   Bei fehlendem `dir<Code>` wird die globale Richtung genutzt und eine Warnung ausgegeben.
+
+ <img src="[img_girl.jpg](https://github.com/user-attachments/assets/6bba0523-fa7d-4548-bdfa-6e48d5f8d76e)" alt="Coordinates-render" width="500" height="600"> 
