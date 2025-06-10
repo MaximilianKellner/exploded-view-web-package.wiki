@@ -1,5 +1,10 @@
 ## KW23
+* Beschriftungs elemente POC 
+* Komplexeres 3d Objekt animieren POC
+
+## KW23
 * Neue Titel und Froschungsfragen
+* Komplexeres 3d Objekt animieren POC
 
 ## KW21
 * POC [3D-Modell im Browser mit Three.js anzeigen](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/blob/main/POC/render-3d-file/poc-render-3d-file-browser.md) Konzeption & Implementation
