@@ -3,10 +3,10 @@
 *
 
 ## KW24
-* POC [Beschriftungs elemente](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels)
+* POC [Beschriftungselemente](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels)
 * POC [Komplexeres 3D Objekt animieren](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/complex-layer-naming-test)
 ## KW23
-* Neue Titel und Froschungsfragen
+* Neue Titel und Forschungsfragen
 * POC [Komplexeres 3D Objekt animieren](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/complex-layer-naming-test) Anfang
 
 ## KW21
@@ -18,9 +18,9 @@
    * Vergleich: 2D‐ vs. 3D‐Ansatz in der Modellierung
 
 ## KW19
-* Tree.js Tests
+* Three.js Tests
 * Doku
-   * update: Concept Map
+   * Update: Concept Map
 
 ## KW18
 * Doku
@@ -30,11 +30,11 @@
 * Doku
    * Exposé
    * Beispiele
-   * Readme
+   * Readme.md
 
 ## KW16
 * Doku
-   * update: Concept Map
+   * Update: Concept Map
    * Exposé
 
 ## KW15
