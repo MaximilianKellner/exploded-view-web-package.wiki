@@ -2,7 +2,7 @@
 
 Objekte müssen benannt werden, um ihre Explosionsebene und optional ihre Richtung zu definieren.
 
-**Format:** `exp-L<Ebenennummer>-dir<Richtungscode>-<OptionalerName>`
+**Format:** `exp-L<Ebenennummer>-dir<Richtungscode>-<Name>`
 
 -   **`exp-`**: (Erforderlich) Markiert das Objekt als explodierbar.
 -   **`L<Ebenennummer>`**: (Erforderlich) Definiert die Explosionsebene (z.B. `L1`, `L3`). Höhere Zahlen = größere Entfernung.
