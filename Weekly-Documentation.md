@@ -5,6 +5,10 @@
 ## KW24
 * POC [Beschriftungselemente](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels)
 * POC [Komplexeres 3D Objekt animieren](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/complex-layer-naming-test)
+* 3D Modell Mainboard
+  - Modellierung
+  - Test von Texturen und Beleuchtung
+
 ## KW23
 * Neue Titel und Forschungsfragen
 * POC [Komplexeres 3D Objekt animieren](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/complex-layer-naming-test) Anfang
