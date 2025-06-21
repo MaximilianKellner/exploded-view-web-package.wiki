@@ -1,3 +1,7 @@
+## KW25
+* Feedback RD1 --> Texte überarbeitet
+*
+
 ## KW24
 * POC [Beschriftungs elemente](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels)
 * POC [Komplexeres 3d Objekt animieren](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/complex-layer-naming-test)
