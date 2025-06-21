@@ -1,5 +1,5 @@
-## Wilkommen im Wiki vom Praxisprojekt 2025 - Exploded Views im Web
-Dieses Wiki domumentiert und erklärt Projektinhalte und die Entwicklungen im Projekt und wurde im Rahmen des Praxisprojekts im Medieninformatik Bachelor an der TH Köln erstellt. 
+## Willkommen im Wiki vom Praxisprojekt 2025 - Exploded Views im Web
+Dieses Wiki dokumentiert und erklärt Projektinhalte und die Entwicklungen im Projekt und wurde im Rahmen des Praxisprojekts im Medieninformatik Bachelor an der TH Köln erstellt.
 
 ## Kontakt
 * Entwickler: [Maximilian Kellner](https://github.com/MaximilianKellner) 
