@@ -1,6 +1,7 @@
 ## KW25
 * Feedback RD1 --> Texte überarbeitet
-* Update: POC [Beschriftungselemente](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels)
+* Update:
+  - POC [Beschriftungselemente](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels)
 
 ## KW24
 * POC [Beschriftungselemente](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels)
