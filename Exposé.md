@@ -1,4 +1,4 @@
-# Modulare und interaktive Exploded Views im Web – Entwicklung eines wiederverwendbaren Vorgehensmodells
+# Konzeption und Entwicklung eines interaktiven (Visualisierungs-)Systems für Exploded Views im Web.
 
 
 ## Zielsetzung der Arbeit
@@ -7,9 +7,14 @@ Das Ziel der Arbeit ist die Erarbeitung eines Vorgehensmodells zur Erstellung vo
 
 Wichtige Aspekte dieser Ausarbeitung sollen Design, Performance und User Experience sein. Es soll dem Nutzer des Vorgehensmodells ermöglicht werden, einfach Exploded Views in seine Webanwendung aufzunehmen. Diese sollen nahtlos in das Design integriert werden können und die Performance nicht unverhältnismäßig beeinträchtigen.
 
-### Forschungsfrage
+### Forschungsfragen
 
-> **Wie lassen sich Exploded Views im Web modular und wiederverwendbar umsetzen und welche Best Practices sowie Herausforderungen existieren dabei?**
+1. Wie lassen sich Exploded Views im Web modular und wiederverwendbar umsetzen und welche Best Practices sowie Herausforderungen existieren dabei?
+2. Welche Vorteile und Möglichkeiten bieten 3D Modelle und Exploded Views im Hinblick auf Storytelling?
+
+> optional: <br>
+    Wie lassen sich Interaktivität und Animation (z.B.  Scroll-  oder Hover-Effekte) integrieren? -->    Geschwindigkeit, easing  (Bewegungskurven), 
+
 
 
 ## Methodisches Vorgehen
