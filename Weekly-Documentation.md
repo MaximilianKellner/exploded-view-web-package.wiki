@@ -4,15 +4,15 @@
 ## KW26
   - POC [Beschriftungselemente 3D](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels-3d)
 * Update:
-  - POC [Beschriftungselemente](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels)
+  - POC [Beschriftungselemente](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels-2d)
 
 ## KW25
 * Feedback RD1 --> Texte überarbeitet
 * Update:
-  - POC [Beschriftungselemente](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels)
+  - POC [Beschriftungselemente](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels-2d)
 
 ## KW24
-* POC [Beschriftungselemente](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels)
+* POC [Beschriftungselemente](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels-2d)
 * POC [Komplexeres 3D Objekt animieren](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/complex-layer-naming-test)
 * 3D Modell Mainboard
   - Modellierung
