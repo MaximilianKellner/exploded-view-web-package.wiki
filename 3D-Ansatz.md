@@ -1,3 +1,11 @@
+## Namenskonvention für taggable Objekte
+
+Objekte, welche ein Textlabel, aber keine Animation bekommen sollen, müssen mit "tag-" starten, um ein Textlabel erhalten zu können.
+
+**Format:** `tag-<Name>`
+
+-   **`tag-`**: (Erforderlich) Markiert das Objekt als taggable.
+
 ## Namenskonvention für explodierbare Objekte
 
 Objekte müssen benannt werden, um ihre Explosionsebene und optional ihre Richtung zu definieren.
