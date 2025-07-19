@@ -1,5 +1,14 @@
+## KW29
+  - POC [Tweakpane GUI](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/tweakpane-GUI)
+  - Erstellung eines [Prototypen](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/Prototyp) mit den getesteten Inhalten und besserer Code Quality und Übersicht
+## KW28
+  - POC [Beschriftungselemente 3D](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels-3d)
+  - Beleuchtung
+
 ## KW27
   - POC [Beschriftungselemente 3D](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels-3d)
+* Update:
+  - Dokumentation (Fragen & Titel)
 
 ## KW26
   - POC [Beschriftungselemente 3D](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels-3d)
