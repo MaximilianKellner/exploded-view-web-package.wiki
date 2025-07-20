@@ -1,4 +1,5 @@
 ## KW29
+  - POC [animejs](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/animejs-test)
   - POC [Tweakpane GUI](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/tweakpane-GUI)
   - Erstellung eines [Prototypen](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/Prototyp) mit den getesteten Inhalten und besserer Code Quality und Übersicht
 ## KW28
