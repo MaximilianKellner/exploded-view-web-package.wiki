@@ -1,3 +1,8 @@
+## KW31
+  - Ui cards 2D figma
+  * Update:
+    - animejs Integration
+
 ## KW30
   * Update:
     - [Prototyp](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/Prototyp)
