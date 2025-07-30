@@ -1,6 +1,7 @@
 ## KW30
   * Update:
     - [Prototyp](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/Prototyp)
+    - animejs Integration
 ## KW29
   - POC [animejs](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/animejs-test)
   - POC [Tweakpane GUI](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/tweakpane-GUI)
