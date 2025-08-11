@@ -1,5 +1,5 @@
 ## KW33
-  - 
+  - animated camera
 
 ## KW32
   * Update:
