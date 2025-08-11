@@ -1,3 +1,9 @@
+## KW33
+  - 
+
+## KW32
+  * Update:
+    - [Text-labels 2D mit Highlight](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels-2d-highlight)
 ## KW31
   - Ui cards 2D figma
   - [Text-labels 2D mit Highlight](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/tree/main/POC/text-labels-2d-highlight)
