@@ -1,6 +1,7 @@
 ## KW33
   - [Animierte Kamera --> Pageload](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/commit/961a56b4f838c7e77bee386c997ae7ab8fc4d293)
   - [Animation on Scroll option](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/commit/638b0db19d319ce58dd31c2c08036c59ac54a961)
+  - [UI Hanlder auf Klasse umgestellt](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/commit/9a5bb89ae51d22c0b6f66085f89d5ec4f9ca235a)
 
 ## KW32
   * Update:
