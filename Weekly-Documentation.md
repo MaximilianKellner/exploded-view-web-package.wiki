@@ -1,5 +1,6 @@
 ## KW33
-  - animated camera
+  - Animierte Kamera
+  - [Animation on Scroll option](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/commit/638b0db19d319ce58dd31c2c08036c59ac54a961)
 
 ## KW32
   * Update:
