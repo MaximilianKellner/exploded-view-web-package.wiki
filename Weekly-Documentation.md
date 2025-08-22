@@ -2,6 +2,7 @@
   - [Performance Anzeige](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/32)
   - [Verbesserte Orbit Controls](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/30)
   - [Animationslogik ausgelagert und verbessert](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/38)
+  - [Scrollanimation mit smoothing](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/18)
 
 ## KW33
   - [Animierte Kamera --> Pageload](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/commit/961a56b4f838c7e77bee386c997ae7ab8fc4d293)
