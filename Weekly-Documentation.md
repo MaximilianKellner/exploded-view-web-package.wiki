@@ -3,7 +3,7 @@
   - Test der Sequenziellen Animation mit einem anderen 3D-Modell
 
   * Update:
-    - [Concept map](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/wiki/Projektziele-und-Konzeption#concept-map
+    - [Concept map](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/wiki/Projektziele-und-Konzeption#concept-map)
 ## KW34)
   - [Performance Anzeige](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/32)
   - [Verbesserte Orbit Controls](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/30)
