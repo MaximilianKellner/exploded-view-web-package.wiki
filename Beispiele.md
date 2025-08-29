@@ -22,3 +22,10 @@ Main Body + Kameraelement Frame für Frame als Animation.
 [Flags](https://www.dji.com/de/mavic-3-pro?site=brandsite&from=landing_page)
 
 <img src="https://github.com/user-attachments/assets/842497f1-c113-487b-9477-c97c5f3cb85a" alt="grafik" width="400"/>
+
+***
+
+[Cards](https://store.google.com/de/product/pixel_10_pro?hl=de)
+
+<img width="400" alt="grafik" src="https://github.com/user-attachments/assets/ad7d641a-5685-41a1-9460-c23303b42b9b" />
+
