@@ -1,6 +1,6 @@
 ## KW35
   - [Sequenzielle Animation + Speed Multiplyer](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/36)
-
+  - Test der Sequenziellen Animation mit einem anderen 3D-Modell
 ## KW34
   - [Performance Anzeige](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/32)
   - [Verbesserte Orbit Controls](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/30)
