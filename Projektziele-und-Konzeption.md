@@ -1,6 +1,7 @@
 ## Concept map
 
 <img width="2636" alt="Praxisprojekt" src="https://github.com/user-attachments/assets/486edb08-191b-4f47-b1f6-6441d5a21a8d" />
+<img width="2636" height="1204" alt="Praxisprojekt" src="https://github.com/user-attachments/assets/cea94c89-eaf6-4a6f-9156-7204c5845ee9" />
 
 [Quelle (Figma Board)](https://www.figma.com/board/RcSMqqvDBrkwL3dCG0Wz6w/Praxisprojekt?node-id=0-1&t=nVdJ3M5cc5YzZ4li-1)
 
