@@ -1,8 +1,10 @@
 ## Tools & Software
 * Three.js https://threejs.org/
-* Spline https://spline.design/
+* babylonjs https://www.babylonjs.com/
 * React Three Fiber https://r3f.docs.pmnd.rs/getting-started/introduction
-* GSAP (Scroll-Animation) https://gsap.com/
+* GSAP https://gsap.com/
+* animejs https://animejs.com/
+* tweakpane https://tweakpane.github.io/docs/
 
 ## Inspiration
 * behance https://www.behance.net/#
