@@ -8,6 +8,6 @@
 
 ## Inspiration
 * behance https://www.behance.net/#
-* https://www.awwwards.com/
-* https://de.pinterest.com/
-* https://dribbble.com/
+* awwwards https://www.awwwards.com/
+* pinterest https://de.pinterest.com/
+* dribbble https://dribbble.com/
