@@ -4,7 +4,7 @@
 
   * Update:
     - [Concept map](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/wiki/Projektziele-und-Konzeption#concept-map)
-## KW34)
+## KW34
   - [Performance Anzeige](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/32)
   - [Verbesserte Orbit Controls](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/30)
   - [Animationslogik ausgelagert und verbessert](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/38)
