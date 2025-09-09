@@ -1,3 +1,6 @@
+# KW36
+  - [Bessere Integrationsmöglichkeit in andere Systeme/ Fokus auf Modularität](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/37)
+
 ## KW35
   - [Sequenzielle Animation + Speed Multiplyer](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/36)
   - Test der Sequenziellen Animation mit einem anderen 3D-Modell
