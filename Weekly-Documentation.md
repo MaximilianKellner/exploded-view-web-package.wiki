@@ -1,4 +1,7 @@
 # KW36
+  - [destroy Methoden](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/42)
+
+# KW36
   - [Bessere Integrationsmöglichkeit in andere Systeme/ Fokus auf Modularität](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/37)
 
 ## KW35
