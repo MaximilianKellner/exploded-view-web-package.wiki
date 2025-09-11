@@ -1,4 +1,5 @@
 # KW37
+  - [Factory-Struktur für InfoElementHandler](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/44)
   - [destroy Methoden](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/42)
 
 # KW36
