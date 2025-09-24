@@ -1,5 +1,8 @@
 Auf dieser Seite werden alle größeren Änderungen im Github Repository und der Codebasis dokumentiert
 
+## KW38
+  Keine großen Repo Änderungen --> an der Wissenschaftlichen Arbeit geschrieben
+
 ## KW37
   - [Interface-Struktur für InfoElementHandler](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/44)
   - [destroy Methoden](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/42)
