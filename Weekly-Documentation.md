@@ -1,4 +1,9 @@
 Auf dieser Seite werden alle größeren Änderungen im Github Repository und der Codebasis dokumentiert
+## KW41
+  - 
+
+## KW40
+  Keine großen Repo Änderungen --> an der Wissenschaftlichen Arbeit geschrieben
 
 ## KW39
   - [Implementation der alternativen Infoelemente --> "attached-card"](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/46)
