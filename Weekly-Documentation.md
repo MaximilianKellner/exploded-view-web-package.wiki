@@ -1,4 +1,6 @@
 Auf dieser Seite werden alle größeren Änderungen im Github Repository und der Codebasis dokumentiert
+## KW42
+  - [Verbesserung der Konfigurationen/Optionen](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/57)
 ## KW41
   - [Highlight Handler auslagern](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/54)
   - [Alternatives Highlight Material--> "Ghost"](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/53)
