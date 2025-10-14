@@ -1,7 +1,9 @@
 Auf dieser Seite werden alle größeren Änderungen im Github Repository und der Codebasis dokumentiert
 ## KW42
-  - [Verbesserung der Konfigurationen/Optionen](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/57)
+  - [Funktionales NPM Package](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/37)
+  - [Installguide](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/commit/37782baccdd7cb147990a759f7e4125c931ad7d1)
 ## KW41
+  - [Verbesserung der Konfigurationen/Optionen](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/57)
   - [Highlight Handler auslagern](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/54)
   - [Alternatives Highlight Material--> "Ghost"](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/53)
 
