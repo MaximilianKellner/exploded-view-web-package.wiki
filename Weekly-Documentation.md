@@ -1,10 +1,11 @@
 Auf dieser Seite werden alle größeren Änderungen im Github Repository und der Codebasis dokumentiert
 
 ## KW42
-  - 
+  - [OrbitControlls Rotationssperre horizontal/vertikal](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/50)
+  - [weniger Überlagerungen bei Pointer beschriftungen](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/58)
 
 ## KW42
-  - [Funktionales NPM Package + Test](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/37)
+  - [Funktionales NPM Package + Testprojekt](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/37)
   - [Installguide](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/commit/37782baccdd7cb147990a759f7e4125c931ad7d1)
 ## KW41
   - [Verbesserung der Konfigurationen/Optionen](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/57)
