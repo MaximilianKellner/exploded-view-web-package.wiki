@@ -29,3 +29,9 @@ Main Body + Kameraelement Frame für Frame als Animation.
 
 <img width="400" alt="grafik" src="https://github.com/user-attachments/assets/ad7d641a-5685-41a1-9460-c23303b42b9b" />
 
+***
+
+[Exploded view](https://www.home-assistant.io/connect/zwa-2/)
+
+<img width="400" alt="grafik" src="https://github.com/user-attachments/assets/bf5873a4-bb83-4337-a1e5-ed02a2c51067" />
+
