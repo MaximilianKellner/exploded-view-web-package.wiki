@@ -3,7 +3,6 @@
 
 `19 Objekte`
 `10,369 Faces`
-`10,496 Verts`
 `27 Materials`
 
 ## Getestete Geräte
