@@ -4,14 +4,7 @@
 
 [Quelle (Figma Board)](https://www.figma.com/board/RcSMqqvDBrkwL3dCG0Wz6w/Praxisprojekt?node-id=0-1&t=nVdJ3M5cc5YzZ4li-1)
 
-## 1. Exploded View Technik und Vorgehen
-- 2D vs. 3D Visualisierungen (svg/Bilder vs volles 3d)
-- Interaktive vs. statische Views
-- Animationstechniken (Scroll-basiert, Hover-Effekte etc.)
-- Tools und Software (z. B. Blender, Unity, WebGL, Three.js)
-- Beschriftung und Erklärung von Bauteilen
-
-## 2. Ziele
+## Ziele
 - Vorgehensmodell zum Erstellen von Exploded Views
 - Wiederverwendbarkeit und Modularität
 - Technischen Aufbau dokumentieren (Webtechnologien, Rendering, Datenstruktur)
