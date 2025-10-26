@@ -37,5 +37,5 @@
 
 ---
 
- **Fazit:**  
-Basierend auf der [Steam Hardware & Software Survey](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam) kann davon ausgegangen werden, dass **die meisten Nutzer ähnliche oder bessere Hardware besitzen**. Somit sollte eine **vergleichbare oder höhere Leistung** auf typischen Desktop- und Laptop-Systemen erreichbar sein. Es wurden in allen Tests weit über 30FPS erreicht. Dies ist ein gutes Ergebnis.
+ **Fazit:**
+Basierend auf der [Steam Hardware & Software Survey](https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam) kann davon ausgegangen werden, dass **die meisten Nutzer ähnliche oder bessere Hardware besitzen**. Somit sollte eine **vergleichbare oder höhere Leistung** auf typischen Desktop- und Laptop-Systemen erreichbar sein. Es wurden in allen Tests weit über 30FPS erreicht. Dies ist ein gutes Ergebnis. Es ist jedoch anzumerken, dass ein Niedriger Akkustand oder Energiespaarmodi die Leistung verschlechtern können.
