@@ -1,6 +1,7 @@
 Auf dieser Seite werden alle größeren Änderungen im Github Repository und der Codebasis dokumentiert
 
 ## KW43
+  - [empfohlener-Workflow Wiki](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/wiki/empfohlener-Workflow)
   - [Schatten](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/8)
   - [OrbitControlls Rotationssperre horizontal/vertikal](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/50)
   - [weniger Überlagerungen bei Pointer beschriftungen](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/58)
