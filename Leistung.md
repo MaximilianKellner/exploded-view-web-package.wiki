@@ -1,5 +1,12 @@
-## Getestete Geräte
+## Getestete Szene
+<img width="500" alt="Getestete Szene" src="https://github.com/user-attachments/assets/3790e607-fd34-4af7-a888-328f182fb1a1" />
 
+`19 Objekte`
+`10,369 Faces`
+`10,496 Verts`
+`27 Materials`
+
+## Getestete Geräte
 ### Desktop-PC
 - **CPU:** AMD Ryzen 5 3600 – 6 Kerne, 4,2 GHz  
 - **GPU:** NVIDIA RTX 2060 Super – 8 GB  
