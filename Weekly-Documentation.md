@@ -5,7 +5,6 @@ Auf dieser Seite werden alle größeren Änderungen im Github Repository und der
   - [OrbitControlls Rotationssperre horizontal/vertikal](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/50)
   - [weniger Überlagerungen bei Pointer beschriftungen](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/issues/58)
   * Update:
-    - Dependencies
     - [README.md](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/blob/main/README.md)
     - [INSTALLATION.md](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/blob/main/INSTALLATION.MD)
 ## KW42
