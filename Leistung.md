@@ -5,6 +5,8 @@
 `10,369 Faces`
 `27 Materials`
 
+Diese Szene könnte weiter optimiert werden, bietet im aktuellen Zustand jedoch eine gute Basis für Tests.
+
 ## Getestete Geräte
 ### Desktop-PC
 - **CPU:** AMD Ryzen 5 3600 – 6 Kerne, 4,2 GHz  
