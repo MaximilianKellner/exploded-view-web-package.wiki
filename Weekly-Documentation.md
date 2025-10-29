@@ -1,5 +1,8 @@
 Auf dieser Seite werden alle größeren Änderungen im Github Repository und der Codebasis dokumentiert
 
+## KW44
+  - [Docker compose + runner Deployment](https://exploded-views-kellner.de-fender.it/)
+
 ## KW43
   - [Leistungstest](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/wiki/Leistung)
   - [empfohlener-Workflow Wiki](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/wiki/empfohlener-Workflow)
