@@ -1,3 +1,19 @@
+# Neue Namenskonvention `exp-config.json`
+```json
+{
+  "_comment": "[X|Y|Z]",
+  "objects": {  
+
+    "Objekt": {
+      "level": 100,
+      "expDirection": [0, -1, 0],
+      "speedMultiplier": 3.5,
+      "sequence": 1
+    },
+  }
+}
+```
+# Alte Namenskonvention POC `layer‐naming‐test`
 ## Namenskonvention für taggable Objekte
 
 Objekte, welche ein Textlabel, aber keine Animation bekommen sollen, müssen mit "tag-" starten, um ein Textlabel erhalten zu können.
