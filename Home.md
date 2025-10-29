@@ -4,6 +4,8 @@ Dieses Wiki dokumentiert und erklärt Projektinhalte und die Entwicklungen im Pr
 Das entstandene Projekt kann installiert und verwendet werden:
 [empfohlener-Workflow](https://github.com/MaximilianKellner/exploded-views-web-praxis-projekt/wiki/empfohlener-Workflow)
 
+Alternativ gibt es eine [Live-Demo](https://exploded-views-kellner.de-fender.it/), welche einge Oprionen abbildet.
+
 ## Kontakt
 * Entwickler: [Maximilian Kellner](https://github.com/MaximilianKellner) 
 * Projektbetreuer: [Christian Noss](https://www.th-koeln.de/personen/christian.noss/)
