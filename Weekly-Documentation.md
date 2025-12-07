@@ -1,5 +1,11 @@
 Auf dieser Seite werden alle größeren Änderungen im Github Repository und der Codebasis dokumentiert
 
+
+Bachelor
+***
+
+
+
 ## KW44
   - [Docker compose + runner Deployment](https://exploded-views-kellner.de-fender.it/)
 
@@ -141,6 +147,3 @@ Auf dieser Seite werden alle größeren Änderungen im Github Repository und der
 ## KW10 2025
 * Doku
    * Recherche -> Themenfindung
-
-
-**...**
