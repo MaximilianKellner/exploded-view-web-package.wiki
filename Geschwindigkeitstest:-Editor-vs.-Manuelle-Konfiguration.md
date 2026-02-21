@@ -51,6 +51,6 @@ Der massive Zeitvorteil von **700 %** lässt sich auf folgende Faktoren zurückf
 
 ## Fazit
 
-Der Test bestätigt, dass der Editor die Einstiegshürde signifikant senkt und die Produktivität in diesem Test **ver-siebenfacht**. 
+Der Test bestätigt, dass der Editor die Einstiegshürde signifikant senkt und die Produktivität in diesem Test **versiebenfacht**. 
 
 Besonders bei komplexen Modellen mit vielen Einzelteilen skaliert dieser Vorteil weiter, da die kognitive Last der räumlichen Zuordnung vom System übernommen wird. Auch die Verwendung weiterer Funktionen wie Intervalle, Rotation und Lichtkonfiguration wird diesen Unterschied weiter hervorheben.
