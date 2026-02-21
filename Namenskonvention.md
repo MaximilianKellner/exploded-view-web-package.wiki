@@ -5,20 +5,21 @@
   "objects": {  
 
     "Objekt": {
-      "level": 100,
-      "expDirection": [0, -1, 0],
-      "speedMultiplier": 3.5,
-      "sequence": 1
+            "level": 0.5,
+            "expDirection": [0, 1, 0],
+            "rotation": [45, 0, 0],
+            "start": 0.1,
+            "end": 0.9
     },
   }
 }
 ```
 - `Objekt`: Name des 3D-Objekts
-- `level`: Ein Multiplikator für die Explosionsdistanz. Dieser Wert bestimmt auf welcher Ebene sich das Objekt zum Abschluss der Animation befindet.
-- `expDirection`: Ein Vektor `[X, Y, Z]`, der die Richtung der Bewegung angibt.
-- `sequence` (optional): Definiert die Reihenfolge der Animation. Teile mit der gleichen Sequenznummer bewegen sich gleichzeitig.
-- `speedMultiplier` (optional): Ein Multiplikator für die Geschwindigkeit der Animation für ein bestimmtes Teil. Dadurch erreicht das Objekt die Zielebene schneller.
-
+- `level`: Multiplikator für die Distanz der Verschiebung.
+- `expDirection`: Richtungsvektor der Bewegung `[X, Y, Z]`.
+- `rotation`: Rotation in Grad während der Animation `[X, Y, Z]`.
+- `start`: Startzeitpunkt der Animation im Gesamtverlauf (0.0 bis 1.0).
+- `end`: Endzeitpunkt der Animation (muss größer als start sein).
 
 # Alte Namenskonvention POC `layer‐naming‐test`
 ## Namenskonvention für taggable Objekte
