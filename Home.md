@@ -5,7 +5,7 @@ Dieses Wiki dokumentiert und erklärt Projektinhalte und die Entwicklungen im Pr
 
 ## Kontakt
 * Entwickler: [Maximilian Kellner](https://github.com/MaximilianKellner) 
-* Prüfer: [Prof. Christian Nosshttps://www.th-koeln.de/personen/christian.noss/)
+* Prüfer: [Prof. Christian Noss](https://www.th-koeln.de/personen/christian.noss/)
 * Zweitprüfer[Prof. Dr. Hoai Viet Nguyen](https://www.th-koeln.de/personen/viet.nguyen/)
 * Projektseite: [Projektseite](https://www.medieninformatik.th-koeln.de/study/bachelor/moduls/ba_bachelorarbeit/)
 
